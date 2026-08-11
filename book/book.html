@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book | InnTravel</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- Book CSS -->
+    <link rel="stylesheet" href="book.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         TOP HEADER
+    ========================== -->
+
+    <div class="top-header">
+
+        <div class="left-top">
+
+            <span>
+                <i class="fa-solid fa-phone"></i>
+                +92 300 1234567
+            </span>
+
+            <span>
+                <i class="fa-solid fa-envelope"></i>
+                info@inntravel.com
+            </span>
+
+        </div>
+
+
+        <div class="right-top">
+
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+
+           <!-- SAME NAVBAR -->
+    <nav>
+
+        <div class="logo">
+            <h2>InnTravel</h2>
+        </div>
+
+
+        <ul>
+
+            <li>
+                <a href="../index.html">
+                    Home
+                </a>
+            </li>
+
+
+            <li>
+                <a href="../index.html#about">
+                    About
+                </a>
+            </li>
+
+
+            <li>
+                <a href="../services/services.html">
+                    Services
+                </a>
+            </li>
+
+
+            <li>
+                 <a href="../gallery/gallery.html">
+                    Gallery
+                </a>
+            </li>
+
+
+            <li>
+                <a class="active" href="../book/book.html">
+                    Book
+                </a>
+            </li>
+
+
+            <li>
+                <a href="../contact/contact.html">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- PAGE CONTENT -->
+</header>
+
+<section class="apply-hero">
+
+    <div class="apply-hero-content">
+
+        <h1>
+            Start Your
+            <span>Journey</span>
+        </h1>
+
+        <p>
+            Tell us about your travel requirements and
+            our team will help you plan the next step.
+        </p>
+
+    </div>
+
+</section>
+
+
+<section class="application-section">
+
+    <div class="application-container">
+
+
+        <!-- LEFT SIDE -->
+
+        <div class="application-info">
+
+            <h2>
+                Plan Your Journey With Us
+            </h2>
+
+            <p>
+                Whether you need visa assistance, tour planning,
+                or accommodation support, tell us what you need
+                and our team will guide you.
+            </p>
+
+
+            <div class="application-feature">
+
+                <div class="application-feature-icon">
+                    ✈
+                </div>
+
+                <div>
+                    <h3>Tour Planning</h3>
+
+                    <p>
+                        Get help planning your destination
+                        and travel experience.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="application-feature">
+
+                <div class="application-feature-icon">
+                    🛂
+                </div>
+
+                <div>
+                    <h3>Visa Assistance</h3>
+
+                    <p>
+                        Get guidance with your visa-related
+                        travel requirements.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="application-feature">
+
+                <div class="application-feature-icon">
+                    🏨
+                </div>
+
+                <div>
+                    <h3>Hotel Reservations</h3>
+
+                    <p>
+                        Let us help you find suitable
+                        accommodation for your trip.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE -->
+
+        <div class="application-form-card">
+
+            <h2>
+                Travel Application
+            </h2>
+
+            <p class="form-description">
+                Fill in your details and tell us about
+                your travel requirements.
+            </p>
+
+
+            <form
+    class="application-form"
+    id="applyForm"
+>
+
+
+    <!-- FULL NAME -->
+
+    <div class="form-group">
+
+        <label for="name">
+            Full Name
+        </label>
+
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            required
+        >
+
+    </div>
+
+
+    <!-- EMAIL -->
+
+    <div class="form-group">
+
+        <label for="email">
+            Email Address
+        </label>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            autocomplete="email"
+            required
+        >
+
+    </div>
+
+
+    <!-- DESTINATION -->
+
+    <div class="form-group">
+
+        <label for="destination">
+            Destination
+        </label>
+
+        <input
+            type="text"
+            id="destination"
+            name="destination"
+            placeholder="Where do you want to travel?"
+            required
+        >
+
+    </div>
+
+
+    <!-- SERVICE -->
+
+    <div class="form-group">
+
+        <label for="service">
+            Service Required
+        </label>
+
+        <select
+            id="service"
+            name="service"
+            required
+        >
+
+            <option value="">
+                Select a service
+            </option>
+
+            <option value="tour">
+                Tour Packages
+            </option>
+
+            <option value="visa">
+                Visa Assistance
+            </option>
+
+            <option value="hotel">
+                Hotel Reservations
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <!-- MESSAGE -->
+
+    <div class="form-group full-width">
+
+        <label for="message">
+            Tell Us About Your Trip
+        </label>
+
+        <textarea
+            id="message"
+            name="message"
+            placeholder="Tell us about your travel plans..."
+            rows="6"
+        ></textarea>
+
+    </div>
+
+
+    <!-- STATUS -->
+
+    <div
+        class="form-status"
+        id="applyStatus"
+        aria-live="polite"
+    ></div>
+
+
+    <!-- SUBMIT -->
+
+    <button
+        type="submit"
+        class="apply-submit"
+        id="applyButton"
+    >
+        Submit Application
+    </button>
+
+
+</form>
+
+        </div>
+
+    </div>
+
+    
+
+<section class="application-steps">
+
+    <h2>
+        How It Works
+    </h2>
+
+    <p class="steps-intro">
+        Getting started is simple. Tell us what you need
+        and we'll guide you through the process.
+    </p>
+
+
+    <div class="steps-grid">
+
+        <div class="step">
+
+            <div class="step-number">
+                01
+            </div>
+
+            <h3>
+                Submit Your Request
+            </h3>
+
+            <p>
+                Fill out the application form with
+                your travel requirements.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">
+                02
+            </div>
+
+            <h3>
+                We Review It
+            </h3>
+
+            <p>
+                Our team reviews your requirements
+                and prepares the next steps.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">
+                03
+            </div>
+
+            <h3>
+                Start Your Journey
+            </h3>
+
+            <p>
+                We help you move forward with
+                your travel plans.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="book.js">
+    
+</script>
+
+</body>
+
+</html>

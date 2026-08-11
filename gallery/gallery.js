@@ -1,0 +1,1 @@
+console.log("InnTravel Gallery page loaded.");
